@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>GameOverDialog</class>
+ <widget class="QDialog" name="GameOverDialog">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>560</width><height>430</height></rect></property>
+  <property name="windowTitle"><string>Game Result</string></property>
+  <layout class="QVBoxLayout" name="resultLayout" stretch="0,0,0,0,1,0">
+   <property name="leftMargin"><number>24</number></property><property name="rightMargin"><number>24</number></property>
+   <property name="topMargin"><number>20</number></property><property name="bottomMargin"><number>20</number></property>
+   <property name="spacing"><number>13</number></property>
+   <item alignment="Qt::AlignHCenter">
+    <widget class="QLabel" name="resultArt"><property name="minimumSize"><size><width>112</width><height>112</height></size></property><property name="maximumSize"><size><width>112</width><height>112</height></size></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget>
+   </item>
+   <item><widget class="QLabel" name="resultTitleLabel"><property name="text"><string>Game result</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item>
+   <item><widget class="QLabel" name="resultMessageLabel"><property name="text"><string/></property><property name="wordWrap"><bool>true</bool></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item>
+   <item>
+    <widget class="QFrame" name="resultStats">
+     <layout class="QHBoxLayout" name="resultStatsLayout" stretch="1,1,1">
+      <property name="leftMargin"><number>11</number></property><property name="rightMargin"><number>11</number></property>
+      <property name="topMargin"><number>12</number></property><property name="bottomMargin"><number>12</number></property>
+      <item><layout class="QVBoxLayout" name="resultDayColumn">
+       <item><widget class="QLabel" name="resultDayHeading"><property name="text"><string>Day reached</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item>
+       <item><widget class="QLabel" name="resultDayLabel"><property name="text"><string>1</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item>
+      </layout></item>
+      <item><layout class="QVBoxLayout" name="resultGoldColumn">
+       <item><widget class="QLabel" name="resultGoldHeading"><property name="text"><string>Gold</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item>
+       <item><widget class="QLabel" name="resultGoldLabel"><property name="text"><string>0</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item>
+      </layout></item>
+      <item><layout class="QVBoxLayout" name="resultReputationColumn">
+       <item><widget class="QLabel" name="resultReputationHeading"><property name="text"><string>Reputation</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item>
+       <item><widget class="QLabel" name="resultReputationLabel"><property name="text"><string>100%</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item>
+      </layout></item>
+     </layout>
+    </widget>
+   </item>
+   <item><spacer name="resultSpacer"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>12</height></size></property></spacer></item>
+   <item><layout class="QHBoxLayout" name="resultButtons" stretch="1,1">
+    <item><widget class="QPushButton" name="restartButton"><property name="text"><string>New game</string></property></widget></item>
+    <item><widget class="QPushButton" name="exitButton"><property name="text"><string>Exit game</string></property></widget></item>
+   </layout></item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

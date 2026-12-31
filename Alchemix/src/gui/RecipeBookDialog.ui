@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+ <class>RecipeBookDialog</class>
+ <widget class="QDialog" name="RecipeBookDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>760</width>
+    <height>520</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Recipe Book</string>
+  </property>
+  <layout class="QVBoxLayout" name="bookLayout">
+   <item>
+    <widget class="QLabel" name="bookTitleLabel">
+     <property name="text">
+      <string>Alchemist’s handbook</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QTabWidget" name="bookTabs">
+     <widget class="QWidget" name="ingredientsTab">
+      <attribute name="title">
+       <string>Ingredients</string>
+      </attribute>
+      <layout class="QHBoxLayout" name="ingredientsTabLayout" stretch="2,3">
+       <item>
+        <widget class="QListWidget" name="ingredientList" />
+       </item>
+       <item>
+        <layout class="QVBoxLayout" name="ingredientDetailColumn" stretch="1,0">
+         <item>
+          <widget class="QTextBrowser" name="ingredientDetails" />
+         </item>
+         <item>
+          <widget class="QLabel" name="ingredientCostLabel">
+           <property name="text">
+            <string />
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="requestsTab">
+      <attribute name="title">
+       <string>Requests</string>
+      </attribute>
+      <layout class="QHBoxLayout" name="requestsTabLayout" stretch="2,3">
+       <item>
+        <widget class="QListWidget" name="requestList" />
+       </item>
+       <item>
+        <widget class="QTextBrowser" name="requestDetails" />
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="closeButton">
+     <property name="text">
+      <string>Close</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources />
+ <connections />
+</ui>

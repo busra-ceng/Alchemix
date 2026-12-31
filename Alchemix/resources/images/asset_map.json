@@ -1,0 +1,392 @@
+{
+  "style": "Inked 2D",
+  "atlases": {
+    "ingredients": {
+      "file": "ingredients_atlas.png",
+      "size": [
+        1448,
+        1086
+      ],
+      "columns": 4,
+      "rows": 3,
+      "entries": [
+        {
+          "name": "Chamomile",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 362,
+            "height": 362
+          },
+          "id": 1
+        },
+        {
+          "name": "Ginger Root",
+          "rect": {
+            "x": 362,
+            "y": 0,
+            "width": 362,
+            "height": 362
+          },
+          "id": 2
+        },
+        {
+          "name": "Mint Leaf",
+          "rect": {
+            "x": 724,
+            "y": 0,
+            "width": 362,
+            "height": 362
+          },
+          "id": 3
+        },
+        {
+          "name": "Willow Bark",
+          "rect": {
+            "x": 1086,
+            "y": 0,
+            "width": 362,
+            "height": 362
+          },
+          "id": 4
+        },
+        {
+          "name": "Honeycomb",
+          "rect": {
+            "x": 0,
+            "y": 362,
+            "width": 362,
+            "height": 362
+          },
+          "id": 5
+        },
+        {
+          "name": "Moonflower",
+          "rect": {
+            "x": 362,
+            "y": 362,
+            "width": 362,
+            "height": 362
+          },
+          "id": 6
+        },
+        {
+          "name": "Mandrake Root",
+          "rect": {
+            "x": 724,
+            "y": 362,
+            "width": 362,
+            "height": 362
+          },
+          "id": 7
+        },
+        {
+          "name": "Lavender",
+          "rect": {
+            "x": 1086,
+            "y": 362,
+            "width": 362,
+            "height": 362
+          },
+          "id": 8
+        },
+        {
+          "name": "Nightshade",
+          "rect": {
+            "x": 0,
+            "y": 724,
+            "width": 362,
+            "height": 362
+          },
+          "id": 9
+        },
+        {
+          "name": "Shadow Moss",
+          "rect": {
+            "x": 362,
+            "y": 724,
+            "width": 362,
+            "height": 362
+          },
+          "id": 10
+        },
+        {
+          "name": "Spider Venom",
+          "rect": {
+            "x": 724,
+            "y": 724,
+            "width": 362,
+            "height": 362
+          },
+          "id": 11
+        },
+        {
+          "name": "Phoenix Ash",
+          "rect": {
+            "x": 1086,
+            "y": 724,
+            "width": 362,
+            "height": 362
+          },
+          "id": 12
+        }
+      ]
+    },
+    "villagers": {
+      "file": "villagers_atlas.png",
+      "size": [
+        1983,
+        793
+      ],
+      "columns": 5,
+      "rows": 2,
+      "entries": [
+        {
+          "name": "Elena",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 397,
+            "height": 396
+          }
+        },
+        {
+          "name": "Arthur",
+          "rect": {
+            "x": 397,
+            "y": 0,
+            "width": 396,
+            "height": 396
+          }
+        },
+        {
+          "name": "Clara",
+          "rect": {
+            "x": 793,
+            "y": 0,
+            "width": 397,
+            "height": 396
+          }
+        },
+        {
+          "name": "Ethan",
+          "rect": {
+            "x": 1190,
+            "y": 0,
+            "width": 396,
+            "height": 396
+          }
+        },
+        {
+          "name": "Lucas",
+          "rect": {
+            "x": 1586,
+            "y": 0,
+            "width": 397,
+            "height": 396
+          }
+        },
+        {
+          "name": "Sophia",
+          "rect": {
+            "x": 0,
+            "y": 396,
+            "width": 397,
+            "height": 397
+          }
+        },
+        {
+          "name": "Liam",
+          "rect": {
+            "x": 397,
+            "y": 396,
+            "width": 396,
+            "height": 397
+          }
+        },
+        {
+          "name": "Hannah",
+          "rect": {
+            "x": 793,
+            "y": 396,
+            "width": 397,
+            "height": 397
+          }
+        },
+        {
+          "name": "Noah",
+          "rect": {
+            "x": 1190,
+            "y": 396,
+            "width": 396,
+            "height": 397
+          }
+        },
+        {
+          "name": "Grace",
+          "rect": {
+            "x": 1586,
+            "y": 396,
+            "width": 397,
+            "height": 397
+          }
+        }
+      ]
+    },
+    "witches": {
+      "file": "witches_atlas.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "columns": 2,
+      "rows": 2,
+      "entries": [
+        {
+          "name": "Morgana",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 627,
+            "height": 627
+          }
+        },
+        {
+          "name": "Vespera",
+          "rect": {
+            "x": 627,
+            "y": 0,
+            "width": 627,
+            "height": 627
+          }
+        },
+        {
+          "name": "Lilith",
+          "rect": {
+            "x": 0,
+            "y": 627,
+            "width": 627,
+            "height": 627
+          }
+        },
+        {
+          "name": "Selene",
+          "rect": {
+            "x": 627,
+            "y": 627,
+            "width": 627,
+            "height": 627
+          }
+        }
+      ]
+    },
+    "cauldron": {
+      "file": "cauldron_atlas.png",
+      "size": [
+        2172,
+        724
+      ],
+      "columns": 3,
+      "rows": 1,
+      "entries": [
+        {
+          "name": "idle",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 724,
+            "height": 724
+          }
+        },
+        {
+          "name": "success",
+          "rect": {
+            "x": 724,
+            "y": 0,
+            "width": 724,
+            "height": 724
+          }
+        },
+        {
+          "name": "failure",
+          "rect": {
+            "x": 1448,
+            "y": 0,
+            "width": 724,
+            "height": 724
+          }
+        }
+      ]
+    }
+  },
+  "images": {
+    "shop_background.png": {
+      "size": [
+        1672,
+        941
+      ]
+    },
+    "ingredient_shelf.png": {
+      "size": [
+        826,
+        1903
+      ],
+      "slot_centers_normalized": [
+        {
+          "x": 0.31,
+          "y": 0.137
+        },
+        {
+          "x": 0.69,
+          "y": 0.137
+        },
+        {
+          "x": 0.31,
+          "y": 0.283
+        },
+        {
+          "x": 0.69,
+          "y": 0.283
+        },
+        {
+          "x": 0.31,
+          "y": 0.428
+        },
+        {
+          "x": 0.69,
+          "y": 0.428
+        },
+        {
+          "x": 0.31,
+          "y": 0.575
+        },
+        {
+          "x": 0.69,
+          "y": 0.575
+        },
+        {
+          "x": 0.31,
+          "y": 0.72
+        },
+        {
+          "x": 0.69,
+          "y": 0.72
+        },
+        {
+          "x": 0.31,
+          "y": 0.866
+        },
+        {
+          "x": 0.69,
+          "y": 0.866
+        }
+      ]
+    },
+    "open_recipe_book.png": {
+      "size": [
+        1610,
+        977
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<RCC>
+ <qresource prefix="/">
+  <file>styles/style.qss</file>
+  <file>images/asset_map.json</file>
+  <file>images/ingredients_atlas.png</file>
+  <file>images/villagers_atlas.png</file>
+  <file>images/witches_atlas.png</file>
+  <file>images/cauldron_atlas.png</file>
+  <file>images/ingredient_shelf.png</file>
+  <file>images/shop_background.png</file>
+  <file>images/open_recipe_book.png</file>
+  <file>images/title_background.png</file>
+  <file>images/workbench_background.png</file>
+  <file>images/gold_coin.png</file>
+ </qresource>
+</RCC>

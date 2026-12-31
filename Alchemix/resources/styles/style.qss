@@ -1,0 +1,151 @@
+/* Alchemix — original hand-inked, warm apothecary theme. */
+QMainWindow, QDialog { background-color: #281c1b; }
+QWidget { color: #f5e5c9; font-family: "DejaVu Sans"; font-size: 14px; }
+QLabel { background: transparent; }
+QFrame#hudFrame { background-color: #271c1b; border-bottom: 2px solid #a78453; }
+QLabel#brandLabel { font-family: "DejaVu Serif"; font-size: 23px; font-weight: bold; color: #f3cc86; padding: 5px 0; }
+QLabel#dayLabel, QLabel#goldLabel, QLabel#reputationLabel, QLabel#shopGoldLabel { color: #f3d59e; font-weight: bold; }
+QLabel#dayLabel { padding: 5px 12px; background: #493127; border: 1px solid #946c48; border-radius: 5px; }
+QWidget#gamePage, QWidget#summaryPage { border-image: url(:/images/shop_background.png) 0 0 0 0 stretch stretch; }
+QWidget#homePanel, QWidget#summaryPanel { background-color: rgba(38, 24, 23, 233); border: 2px solid #b18a56; border-radius: 12px; }
+QLabel#homeDayLabel { font-family: "DejaVu Serif"; color: #f3d59e; font-size: 48px; font-weight: bold; padding: 10px; }
+QLabel#summaryTitleLabel { font-family: "DejaVu Serif"; color: #f3d59e; font-size: 32px; font-weight: bold; padding: 10px; }
+QLabel#earnedGoldLabel, QLabel#endReputationLabel { font-size: 34px; font-weight: bold; padding: 8px; }
+QLabel#earnedGoldLabel { color: #f8d693; }
+QLabel#endReputationLabel { color: #b8d7a0; }
+QLabel#endGoldLabel, QLabel#reputationChangeLabel { color: #e3c7a1; }
+QLabel#inventoryTitleLabel, QLabel#bookHeadingLabel { font-family: "DejaVu Serif"; font-size: 20px; font-weight: bold; color: #f6d79f; background-color: rgba(44, 26, 22, 220); border: 1px solid #af8551; border-radius: 5px; padding: 6px; }
+QFrame#shelfFrame { border-image: url(:/images/ingredient_shelf.png) 0 0 0 0 stretch stretch; }
+QToolButton[ingredientButton="true"] { background: transparent; color: #fff2cc; border: 1px solid transparent; border-radius: 5px; font-size: 12px; font-weight: bold; padding: 1px; }
+QToolButton[ingredientButton="true"]:hover { background-color: rgba(240, 199, 115, 55); border: 1px solid #e6c38c; }
+QToolButton[ingredientButton="true"]:pressed { background-color: rgba(255, 218, 140, 90); }
+QToolButton[ingredientButton="true"]:disabled { color: #d3bb9a; border-color: transparent; }
+QFrame#customerGroup { background-color: rgba(46, 29, 27, 226); border: 2px solid #b58a55; border-radius: 8px; }
+QLabel#customerNameLabel { color: #f3d59e; font-family: "DejaVu Serif"; font-weight: bold; font-size: 21px; }
+QFrame#dialoguePanel { background: #e6cca0; border: 2px solid #987047; border-radius: 7px; }
+QLabel#customerTypeLabel { color: #77452e; font-size: 12px; font-weight: bold; }
+QLabel#dialogueLabel, QLabel#feedbackLabel { color: #38261e; font-size: 20px; }
+QLabel#accuracyLabel { color: #543a28; font-size: 12px; font-weight: bold; }
+QLabel#customerResultLabel { color: #694021; font-size: 16px; font-weight: bold; }
+QLabel#customerResultLabel[resultState="success"] { color: #2b653c; }
+QLabel#customerResultLabel[resultState="failure"] { color: #a03a36; }
+QLabel#customerResultLabel[resultState="refused"] { color: #845318; }
+QPushButton { background-color: #583b2d; color: #f9e5c0; border: 1px solid #bd9560; border-radius: 5px; padding: 8px 11px; font-weight: bold; }
+QPushButton:hover { background-color: #76543a; border-color: #f1ce91; }
+QPushButton:pressed { background-color: #3c2923; }
+QPushButton:disabled { background-color: #392e2a; color: #bcaa95; border-color: #6c5541; }
+QPushButton#mixButton, QPushButton#playButton, QPushButton#nextButton, QPushButton#nextDayButton, QPushButton#buyButton, QPushButton#restartButton { background-color: #c09251; border: 1px solid #f2cb88; color: #2e2118; }
+QPushButton#mixButton:hover, QPushButton#playButton:hover, QPushButton#nextButton:hover, QPushButton#nextDayButton:hover, QPushButton#buyButton:hover, QPushButton#restartButton:hover { background-color: #edc688; }
+QPushButton#mixButton:disabled, QPushButton#nextButton:disabled, QPushButton#nextDayButton:disabled, QPushButton#buyButton:disabled { background-color: #453832; color: #b9a58e; border-color: #76604d; }
+QPushButton#playButton { font-size: 21px; padding: 15px 45px; }
+QPushButton#mixButton { font-family: "DejaVu Serif"; font-size: 19px; padding: 9px 35px; }
+QPushButton#refuseButton { background: #7d433b; color: #fff0d7; border-color: #b17e5d; }
+QPushButton#refuseButton:hover { background: #9a5347; }
+QPushButton#slot1Button, QPushButton#slot2Button, QPushButton#slot3Button { background-color: rgba(50, 31, 27, 230); border: 2px dashed #c4a06a; border-radius: 7px; color: #f1d6a5; font-size: 12px; padding: 2px; }
+QPushButton#slot1Button:hover, QPushButton#slot2Button:hover, QPushButton#slot3Button:hover { border: 2px solid #ffdc9c; background-color: #6c4733; }
+QPushButton#slot1Button:disabled, QPushButton#slot2Button:disabled, QPushButton#slot3Button:disabled { color: #c7ad8a; }
+QPushButton#ingredientsTabButton, QPushButton#requestsTabButton, QPushButton#recipeButton, QPushButton#prevPageButton, QPushButton#nextPageButton { font-size: 12px; padding: 6px 8px; }
+QPushButton#ingredientsTabButton:checked, QPushButton#requestsTabButton:checked { background: #dec08b; color: #38261e; border-color: #f1d5a7; }
+QFrame#openBookFrame { border-image: url(:/images/open_recipe_book.png) 0 0 0 0 stretch stretch; }
+QWidget#leftBookPage, QWidget#rightBookPage { background: transparent; }
+QLabel#leftBookTitle, QLabel#rightBookTitle { font-family: "DejaVu Serif"; color: #4a2d20; font-size: 16px; font-weight: bold; }
+QLabel#leftBookText, QLabel#rightBookText { color: #3f2b20; font-size: 13px; }
+QLabel#leftBookCost, QLabel#rightBookCost { color: #81522e; font-size: 11px; font-weight: bold; }
+QLabel#bookPageLabel { background: rgba(38, 25, 21, 210); border-radius: 3px; color: #f3d59e; font-size: 12px; }
+QProgressBar { border: 1px solid #ab8558; background: #392c25; border-radius: 4px; text-align: center; color: #fff2dc; font-size: 12px; font-weight: bold; }
+QProgressBar::chunk { background-color: #577b4c; border-radius: 3px; }
+QProgressBar#accuracyBar { background: #5a4231; }
+QProgressBar#accuracyBar::chunk { background: #60874c; }
+QGroupBox { background: #3d2b25; border: 1px solid #98754c; border-radius: 7px; margin-top: 14px; padding: 10px; font-weight: bold; }
+QGroupBox::title { subcontrol-origin: margin; left: 10px; padding: 0 5px; color: #f4d197; }
+QLabel#bookTitleLabel, QLabel#resultTitleLabel { font-family: "DejaVu Serif"; font-size: 23px; color: #f4d197; font-weight: bold; }
+QListWidget, QTableWidget, QTextBrowser, QSpinBox { background: #392b24; color: #f6e5ce; border: 1px solid #8e704d; border-radius: 4px; selection-background-color: #7c5735; selection-color: #fff0ce; }
+QListWidget::item { padding: 6px; }
+QHeaderView::section { background-color: #5a3b2d; color: #f7e0b4; border: 0px; padding: 7px; }
+QTabWidget::pane { border: 1px solid #98754c; }
+QTabBar::tab { background: #4c3429; color: #efd7ac; padding: 8px 14px; }
+QTabBar::tab:selected { background: #b58c55; color: #2c2119; }
+QToolTip { background: #f4dfb8; color: #39271d; border: 1px solid #9c7042; padding: 5px; }
+
+/* Visual revision 2: title screen, wooden counter, merchant cards and end result. */
+QWidget#gamePage { border-image: url(:/images/workbench_background.png) 0 0 0 0 stretch stretch; }
+QWidget#homePanel { background-color: transparent; border: none; }
+QLabel#homeTitleLabel { font-family: "DejaVu Serif"; font-size: 86px; font-weight: bold; color: #ffe1a4; padding: 0 12px; }
+QLabel#homeDayLabel { font-size: 29px; color: #f9e7d4; padding: 0 0 4px; }
+QPushButton#playButton { background-color: #d9ae65; border: 2px solid #f7d99c; border-radius: 10px; color: #322116; font-family: "DejaVu Serif"; font-size: 23px; padding: 12px 40px; }
+QPushButton#playButton:hover { background-color: #f4d197; }
+QPushButton#helpButton { background-color: rgba(31,22,44,220); border: 1px solid #cda573; border-radius: 7px; padding: 10px 20px; color: #f7ddad; }
+QPushButton#helpButton:hover { background-color: #543753; }
+QDialog#storyDialog { background-color: #292036; border: 2px solid #b99361; }
+QLabel#storyTitle { color: #f9daa2; font-family: "DejaVu Serif"; font-size: 22px; font-weight: bold; }
+QScrollArea#storyText { background-color: #362a3e; border: 1px solid #a37f62; border-radius: 5px; }
+QWidget#storyBody { background-color: #362a3e; }
+QLabel#storyParagraph { color: #fcf0d9; font-size: 15px; }
+QLabel#ingredientCostLabel { color: #f3d59e; font-weight: bold; padding: 8px; }
+QPushButton#storyCloseButton { background-color: #d9ae65; color: #2e2118; border: 1px solid #f2d5a1; padding: 12px 26px; }
+
+QLabel#leftBookTitle, QLabel#rightBookTitle { font-size: 16px; }
+QLabel#leftBookText, QLabel#rightBookText { font-size: 13px; padding: 0 2px; }
+QLabel#leftBookCost, QLabel#rightBookCost { font-size: 12px; }
+
+QDialog#ShopDialog { background-color: #2b1e1b; }
+QLabel#shopTitleLabel { font-family: "DejaVu Serif"; font-size: 28px; color: #f5d6a0; font-weight: bold; }
+QLabel#shopGoldLabel { font-size: 20px; }
+QLabel#shopHintLabel { color: #d9b997; font-size: 13px; }
+QScrollArea#shopScroll, QWidget#shopCatalog { background-color: #2b1e1b; border: none; }
+QPushButton[shopCard="true"] { background-color: #493125; border: 1px solid #a27b4c; border-radius: 9px; padding: 0; }
+QPushButton[shopCard="true"]:hover { background-color: #61432f; border: 2px solid #c7a06c; }
+QPushButton[shopCard="true"]:checked { background-color: #765235; border: 2px solid #f1d29b; }
+QPushButton[shopCard="true"]:focus { border-color: #f5d497; }
+QLabel#merchantItemName { font-family: "DejaVu Serif"; font-weight: bold; font-size: 15px; color: #ffe6b6; }
+QLabel#merchantItemPrice { font-weight: bold; color: #f8d282; font-size: 13px; }
+QLabel#merchantStockLabel, QLabel#merchantOwnLabel { color: #eed4b0;     font-size: 15px; font-weight: bold; }
+QPushButton[shopCard="true"][soldOut="true"] { border-color: #6a5143; }
+QFrame#purchasePanel { background-color: #3b2921; border: 1px solid #a07a4d; border-radius: 7px; }
+QLabel#selectedNameLabel { color: #f4d197; font-weight: bold; }
+QLabel#costLabel { font-size: 16px; color: #f6d88c; }
+QLabel#statusLabel { color: #b8d7a0; min-height: 18px; }
+QScrollBar:vertical { background: #2b1e1b; width: 12px; margin: 0; }
+QScrollBar::handle:vertical { background: #997249; border-radius: 5px; min-height: 24px; }
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0; }
+
+QDialog#GameOverDialog { background-color: #2c1e1c; }
+QLabel#resultTitleLabel { font-size: 35px; color: #f7d598; }
+QLabel#resultMessageLabel { font-size: 14px; color: #ebd6b8; }
+QFrame#resultStats { background-color: #3c2a24; border: 1px solid #b28c54; border-radius: 8px; }
+QLabel#resultDayHeading, QLabel#resultGoldHeading, QLabel#resultReputationHeading { font-size: 12px; color: #d7b992; }
+QLabel#resultDayLabel, QLabel#resultGoldLabel, QLabel#resultReputationLabel { font-size: 25px; font-weight: bold; color: #f6d598; }
+QLabel#resultReputationLabel { color: #c5dca6; }
+QPushButton#restartButton, QPushButton#exitButton { min-height: 25px; }
+
+
+/* Wider, keyboard-accessible shop quantity controls. */
+QPushButton#quantityMinusButton, QPushButton#quantityPlusButton {
+    font-size: 22px;
+    padding: 0;
+    color: #ffe5b3;
+    background: #765235;
+    border: 1px solid #cda573;
+    border-radius: 5px;
+}
+QPushButton#quantityMinusButton:hover, QPushButton#quantityPlusButton:hover {
+    background: #976a43;
+}
+QPushButton#quantityMinusButton:pressed, QPushButton#quantityPlusButton:pressed {
+    background: #493125;
+}
+QPushButton#quantityMinusButton:disabled, QPushButton#quantityPlusButton:disabled {
+    background: #453832;
+    color: #9b8877;
+    border-color: #76604d;
+}
+QSpinBox#quantitySpin {
+    font-size: 18px;
+    font-weight: bold;
+    padding: 2px;
+}
+
+/* Demo entry: secondary action, matching the magical title-screen palette. */
+QPushButton#demoButton { background-color: rgba(39,27,49,230); border: 2px solid #d9ae65; border-radius: 9px; color: #f7ddad; font-family: "DejaVu Serif"; font-size: 19px; padding: 8px 30px; }
+QPushButton#demoButton:hover { background-color: #624657; border-color: #f7d99c; }
+QPushButton#demoButton:pressed { background-color: #302139; }
